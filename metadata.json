@@ -1,0 +1,8 @@
+{
+  "name": "Tarang Home Appliances",
+  "description": "AI Customer Resolution Desk for Tarang Home Appliances with Supabase policy engine, staff workbench, and evaluation suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
